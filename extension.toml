@@ -29,8 +29,3 @@ languages = ["Cangjie"]
 
 [debug_locators.cangjie-debug-locator]
 
-[[capabilities]]
-kind = "process:exec"
-command = "find"
-args = ["*", "-name", "cjpm.toml"]
-
