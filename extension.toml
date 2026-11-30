@@ -7,7 +7,7 @@ description = "Cangjie language support"
 authors = ["Luke Naylor <luke.naylor@h-partners.com>"]
 themes = []
 icon_themes = []
-languages = ["Cangjie", "CJPM"]
+languages = ["Cangjie"]
 file_types =["cj", "cjpm.toml"]
 
 [lib]
